@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Portal de Certificados - GEOSPACE-SOLUTIONS S.A.S.</title>
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header>
+  <img src="./logo.png" alt="Geospace Solutions" width="600" height="207">
+  <p>Portal de Certificados</p>
+</header>
+<main>
+  <h1>Descarga tu certificado</h1>
+  <p class="intro">Ingresa el código personal que recibiste. Verás los certificados de todos tus cursos y talleres.</p>
+  <section class="tarjeta">
+    <form id="formulario">
+      <label for="codigo">Código personal</label>
+      <input id="codigo" type="text" placeholder="XXXX-XXXX-XXXX" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+      <button id="buscar" type="submit">Buscar certificados</button>
+    </form>
+    <div id="resultado" aria-live="polite"></div>
+  </section>
+</main>
+<footer>© 2026 GEOSPACE-SOLUTIONS S.A.S. Todos los derechos reservados. Documento confidencial y de propiedad de la empresa.</footer>
+<script src="./app.js"></script>
+</body>
+</html>

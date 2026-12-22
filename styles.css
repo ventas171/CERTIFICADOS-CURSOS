@@ -1,0 +1,29 @@
+:root{--oscuro:#0a1122;--azul:#1a2744;--oro:#c9a84c;--oro2:#d9b85c;--verde:#577319;--verde2:#688a1f;--suave:#b4bfcd}
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:var(--azul)}
+body{font-family:Inter,system-ui,"Segoe UI",sans-serif;line-height:1.5;background:linear-gradient(135deg,var(--oscuro),var(--azul));color:#fff;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:16px max(24px,calc(50vw - 576px));background:rgba(10,17,34,.8);border-bottom:1px solid rgba(255,255,255,.1)}
+header img{height:58px;width:auto}
+header p{font-size:1.3rem;font-weight:600;color:var(--oro)}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px}
+h1{font-size:clamp(1.8rem,6vw,2.5rem);line-height:1.2;text-align:center}
+.intro{max-width:540px;margin:14px 0 32px;text-align:center;color:var(--suave);font-size:1.08rem}
+.tarjeta{width:100%;max-width:540px;padding:clamp(22px,6vw,38px);border:1px solid rgba(201,168,76,.3);border-radius:16px;background:rgba(26,39,68,.7);box-shadow:0 8px 32px rgba(0,0,0,.3)}
+label{display:block;margin-bottom:8px;color:var(--suave)}
+input{width:100%;padding:15px;border:1px solid #7f8ba0;border-radius:8px;background:rgba(0,0,0,.2);color:#fff;font:600 1.15rem Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+input::placeholder{color:#8e9aad;font-weight:400}
+button{width:100%;padding:15px;border:0;border-radius:8px;font:600 1.05rem Inter,system-ui,sans-serif;cursor:pointer}
+button:disabled{opacity:.65;cursor:wait}
+:focus-visible{outline:3px solid var(--oro2);outline-offset:2px}
+#buscar{margin-top:20px;background:var(--oro);color:var(--oscuro)}
+#buscar:hover{background:var(--oro2)}
+#resultado:not(:empty){margin-top:28px;padding-top:26px;border-top:1px solid rgba(255,255,255,.15)}
+.persona{font-size:1.2rem;font-weight:700;color:var(--oro);overflow-wrap:anywhere}
+.curso{margin-top:20px}
+.curso h2{font-size:1.05rem;line-height:1.4}
+.curso p{color:var(--suave);font-size:.95rem;margin:4px 0 12px}
+.curso button{background:var(--verde);color:#fff}
+.curso button:hover{background:var(--verde2)}
+.error{color:#ffa3a3}
+footer{padding:20px;text-align:center;font-size:.85rem;color:var(--suave);background:rgba(10,17,34,.5)}
+@media(max-width:560px){header{justify-content:center}}
